@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "7rFSojkvvRsI6hWVg5/ayERn+iJKLvxqMjc1t93C/Tc=",
+  "Source": "MindBridge.API",
+  "BasePath": "_content/MindBridge.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
